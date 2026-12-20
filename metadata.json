@@ -1,0 +1,7 @@
+{
+  "name": "Self-Evolving MCP Brain",
+  "description": "Design taste memory & Gemini assistant: capture patterns you like with one click or a browser extension, store them locally, and automatically feed your saved taste into AI generations.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

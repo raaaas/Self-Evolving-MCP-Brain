@@ -1,0 +1,72 @@
+[
+  {
+    "id": "c8cfda3e-4843-4713-ac34-a3cba91779fc",
+    "title": "Calm Dark Surface Hierarchy",
+    "url": "",
+    "type": "pattern",
+    "category": "Color",
+    "summary": "Use layered charcoal surfaces (#0f1115 base, #161a22 panel, #1c2230 elevated) with subtle 1px #2a3142 borders instead of heavy drop shadows or neon glows.",
+    "code": ":root { --bg: #0f1115; --panel: #161a22; --panel-2: #1c2230; --border: #2a3142; }",
+    "tags": [
+      "dark-mode",
+      "css",
+      "minimal"
+    ],
+    "colors": [
+      "#0f1115",
+      "#161a22",
+      "#2a3142",
+      "#7cf0bd"
+    ],
+    "fonts": [
+      "Inter",
+      "system-ui"
+    ],
+    "source": "app",
+    "enabled": true,
+    "createdAt": "2026-12-20T05:13:53.226Z"
+  },
+  {
+    "id": "06ebc0db-1cfa-4837-af9d-8451f9c57ac6",
+    "title": "Crisp Spring Hover Micro-Interaction",
+    "url": "",
+    "type": "snippet",
+    "category": "Motion",
+    "summary": "Keep hover feedback fast (150ms cubic-bezier) with a tiny 1px lift and border color shift rather than distracting bounces.",
+    "code": ".card { transition: transform 150ms cubic-bezier(0.2, 0, 0, 1), border-color 150ms ease; }\n.card:hover { transform: translateY(-1px); border-color: #6ea8fe; }",
+    "tags": [
+      "motion",
+      "micro-interaction",
+      "css"
+    ],
+    "colors": [
+      "#6ea8fe"
+    ],
+    "fonts": [],
+    "source": "app",
+    "enabled": true,
+    "createdAt": "2026-12-20T05:13:53.226Z"
+  },
+  {
+    "id": "6076c8fc-70ef-4cae-929d-218f1cd39b89",
+    "title": "Editorial Spacing & Tight Tracking",
+    "url": "",
+    "type": "pattern",
+    "category": "Typography",
+    "summary": "Pair compact bold headings (-0.02em letter-spacing) with comfortable 1.5 line-height body copy and generous breathing room inside cards.",
+    "code": "h2 { font-size: 18px; font-weight: 600; letter-spacing: -0.02em; }\np { font-size: 14px; line-height: 1.5; color: #b7becf; }",
+    "tags": [
+      "typography",
+      "minimal",
+      "layout"
+    ],
+    "colors": [],
+    "fonts": [
+      "system-ui",
+      "SF Mono"
+    ],
+    "source": "app",
+    "enabled": true,
+    "createdAt": "2026-12-20T05:13:53.226Z"
+  }
+]
